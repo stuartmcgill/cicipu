@@ -42,7 +42,7 @@ rsync -avz --delete -e "ssh -p <PORT>" .output/ <USERNAME>@stuartmcgill.org:~/do
 Then on the server:
 
 ```bash
-npm install --omit=dev
+npm install dotenv --no-save
 ```
 
 ### Restart the app
